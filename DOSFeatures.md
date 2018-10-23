@@ -30,11 +30,10 @@ Below an example directory layout for several assigns is shown. Here, _SYS_ is a
         0 -> /tmp/.arix/.volumes/System/Libs
         1 -> /tmp/.arix/.volumes/System/Classes
       IMAGES/
-        target -> SYS:System/Images
+        defer -> SYS:System/Images
       TEST/
         path -> USB0:data
 </pre>
-
 
 ### Devices
 
