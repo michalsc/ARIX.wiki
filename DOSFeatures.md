@@ -11,7 +11,7 @@ An Assign of name _X_ is a directory within the afore mentoned tmp filesystem, e
 
 - Regular assign - contains objects named by ordinal numbers starting from 0, each of them being a symbolic link to assigned target. 
 
-- Late binding assign - contains single symbolic link named _target_. The first time the assign is accessed, the target will of the link will be read, evaluated and symlinked under the _0_ name. The assign will be thus converted to regular one.
+- Late binding assign - contains single symbolic link named _defer_. The first time the assign is accessed, the target will of the link will be read, evaluated and symlinked under the _0_ name. The assign will be thus converted to regular one.
 
 - Path assign - contains single file named _path_. The file itself is a symbolic link whereas the target of the link is resolved every time the assign is accessed.
 
